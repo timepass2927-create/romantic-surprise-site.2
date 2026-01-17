@@ -1,0 +1,9 @@
+romantic-surprise-site/
+├── index.html
+├── styles.css
+├── script.js
+├── image1.jpg
+├── image2.jpg
+├── image3.jpg
+├── image4.jpg
+└── music.mp3
